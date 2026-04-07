@@ -1470,10 +1470,10 @@ a.navbar-brand {
     justify-content: center;
     align-items: center;
     gap: 24px;
+    flex-wrap: wrap;
 }
 
 .contact-part .container-fluid .row .col {
-    width: 22.3333%;
     padding: 42px;
     text-align: center;
     text-align: center;

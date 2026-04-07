@@ -348,7 +348,7 @@
         display: block;
     }
 
-     .side_menu-dropdown:hover .side_menu-dropdown .dropdown {
+    .side_menu-dropdown:hover .side_menu-dropdown .dropdown {
         display: block;
     }
 }
@@ -456,7 +456,7 @@
         column-count: 2;
     }
 
-    .gallery-part .gallery-btn{
+    .gallery-part .gallery-btn {
         margin-top: 30px;
     }
 
@@ -511,5 +511,27 @@
 
     .shape {
         opacity: 0.8;
+    }
+
+
+    .contact-part .container-fluid .contact-row {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+        padding: 0;
+    }
+
+
+    .contact-part .container-fluid .row .col {
+        width: 100%;
+        padding: 60px 30px;
+    }
+
+    .contact-info{
+        font-size: 18px;
+    }
+
+    .conatct-map iframe {
+        width: 100%;
     }
 }
