@@ -187,7 +187,7 @@ a.navbar-brand {
 
 .hero {
     height: 100vh;
-    background: url("/Assets/Images/coupale-img.jpeg") center/cover no-repeat;
+    background: url("../Images/coupale-img.jpeg") center/cover no-repeat;
     position: relative;
     display: flex;
     align-items: center;
